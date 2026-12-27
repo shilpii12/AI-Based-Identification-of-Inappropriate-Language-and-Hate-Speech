@@ -1,0 +1,2 @@
+# AI-Based-Identification-of-Inappropriate-Language-and-Hate-Speech
+An AI-based system designed to identify and detect inappropriate language, offensive content, and hate speech in text using Natural Language Processing (NLP) and Machine Learning techniques. The project analyzes user-generated text and classifies content to help create safer, more respectful, and positive online communication environments.
